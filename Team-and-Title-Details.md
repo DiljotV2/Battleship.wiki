@@ -1,1 +1,1 @@
-Welcome to the Battleship wiki!
+Note who is in your team and the title of the game.
