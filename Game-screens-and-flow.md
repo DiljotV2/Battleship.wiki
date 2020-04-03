@@ -18,5 +18,7 @@ For example, show the intro/splash screen, main menu, options, in-game, highscor
 ![Battleship Closing Credit](![image](https://user-images.githubusercontent.com/62127749/78326838-146f4680-75c7-11ea-8daa-c935b8ae2be1.jpg))
 
 [[images/bs1.png]]
+[[/images/path/to/image.ext|ALT TEXT]]
+[[https://github.com/DiljotV2/Battleship/]]
 
 
