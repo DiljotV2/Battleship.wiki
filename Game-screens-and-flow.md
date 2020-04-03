@@ -11,6 +11,8 @@ For example, show the intro/splash screen, main menu, options, in-game, highscor
 
 ![Battleship Instructions](![image](https://user-images.githubusercontent.com/62127749/78326881-2f41bb00-75c7-11ea-8c4f-940df2fd7fc4.png))
 
-![Battleship Gamplay](![image](https://user-images.githubusercontent.com/62127749/78326856-19cc9100-75c7-11ea-9998-d0b132f4717e.JPG))
+![Battleship Gameplay](![image](https://user-images.githubusercontent.com/62127749/78326856-19cc9100-75c7-11ea-9998-d0b132f4717e.JPG))
+
+![Battleship GameFlow](![image](https://user-images.githubusercontent.com/62127749/78327495-be030780-75c8-11ea-9e91-7387a07f151f.jpg))
 
 ![Battleship Closing Credit](![image](https://user-images.githubusercontent.com/62127749/78326838-146f4680-75c7-11ea-8daa-c935b8ae2be1.jpg))
