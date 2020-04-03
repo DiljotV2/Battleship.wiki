@@ -19,6 +19,6 @@ For example, show the intro/splash screen, main menu, options, in-game, highscor
 
 [[images/bs1.png]]
 [[/images/path/to/image.ext|ALT TEXT]]
-[[https://github.com/DiljotV2/Battleship/]]
+[[https://github.com/DiljotV2/Battleship/bs1.png]]
 
 
