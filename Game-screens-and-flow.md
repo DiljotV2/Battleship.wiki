@@ -1,4 +1,4 @@
 
-[[https://github.com/DiljotV2/Battleship/bs1.png]]
+[[https://github.com/DiljotV2/Battleship/bs1.PNG]]
 
 
