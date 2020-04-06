@@ -1,5 +1,5 @@
 
-[[https://github.com/DiljotV2/Battleship/blob/master/bs1.PNG|ALT Logo]]
+[[![Logo](https://github.com/DiljotV2/Battleship/blob/master/bs1.PNG)|ALT Logo]]
 
 [[https://github.com/DiljotV2/Battleship/blob/master/bs2.PNG|ALT Intro]]
 
