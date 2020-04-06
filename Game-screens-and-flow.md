@@ -1,5 +1,5 @@
 ![Home page](https://user-images.githubusercontent.com/62127749/78325301-f9023c80-75c2-11ea-9689-5c23cbde5156.png)
-![Logo](https://github.com/DiljotV2/Battleship/blob/master/bs1.PNG)
+![Main Menu](https://user-images.githubusercontent.com/62127749/78325427-4383b900-75c3-11ea-931d-5e0cb7247ded.png)
 
 [[https://github.com/DiljotV2/Battleship/blob/master/bs2.PNG|ALT Intro]]
 
