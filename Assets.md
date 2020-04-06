@@ -1,6 +1,3 @@
-> List (no need for graphics in this basic document) what assets, in this case
-images and audio files are needed.
-
 # By media type
 ## Images
 * Title screen graphics
