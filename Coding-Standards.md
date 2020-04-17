@@ -1,1 +1,3 @@
 > Determine appropriate coding standards... Briefly document pros/cons
+
+Unable to access SwinBrain for recommendations, it seems to be down. As this is a new code base we can choose whichever standard we like, so my recommendation is for Microsoft's guidelines here: [https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
