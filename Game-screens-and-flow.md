@@ -1,5 +1,5 @@
 ## Logo
-**
+***
 
 ![Home page](https://user-images.githubusercontent.com/62127749/78325301-f9023c80-75c2-11ea-9689-5c23cbde5156.png)
 ## Main Menu
